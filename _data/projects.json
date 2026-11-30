@@ -1,5 +1,14 @@
 [
   {
+    "name": "sekigae",
+    "url": "https://Aotumuri.github.io/sekigae/",
+    "github_url": "https://github.com/Aotumuri/sekigae",
+    "description": "",
+    "updated_at": "2026-11-30T08:07:03Z",
+    "stars": 0,
+    "language": "TypeScript"
+  },
+  {
     "name": "isekai-sim",
     "url": "https://Aotumuri.github.io/isekai-sim/",
     "github_url": "https://github.com/Aotumuri/isekai-sim",
