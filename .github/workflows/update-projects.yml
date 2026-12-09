@@ -49,6 +49,9 @@ jobs:
       - name: Build site
         uses: actions/jekyll-build-pages@v1
 
+      - name: Publish project index JSON
+        run: cp _data/projects.json _site/projects.json
+
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
 
